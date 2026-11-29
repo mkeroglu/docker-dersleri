@@ -22,12 +22,12 @@ cd bolum-5-compose
 | Süre | Konu |
 |---|---|
 | 0:00 | Giriş |
-| 0:00 | Uygulama: ziyaret sayacı |
-| 0:00 | compose.yaml satır satır |
-| 0:00 | Tek komutla ayağa kaldırmak |
-| 0:00 | down ile down -v farkı |
-| 0:00 | depends_on tuzağı ve healthcheck |
-| 0:00 | Özet ve ödev |
+| 0:16 | Uygulama: ziyaret sayacı |
+| 1:17 | compose.yaml satır satır |
+| 2:36 | Tek komutla ayağa kaldırmak |
+| 3:39 | down ile down -v farkı |
+| 4:29 | depends_on tuzağı ve healthcheck |
+| 5:31 | Özet ve ödev |
 
 ---
 
