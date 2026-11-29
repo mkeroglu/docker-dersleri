@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merhaba Docker</title>
+<style>
+  :root { --ink:#161630; --sun:#ffcc29; --mint:#40deaa; --pink:#ff69aa; --blue:#2563eb; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    font-family: "Inter", "Segoe UI", system-ui, sans-serif; color: var(--ink);
+    background: radial-gradient(circle at 20% 20%, #8c46ff 0, transparent 45%),
+                radial-gradient(circle at 85% 80%, #00b9eb 0, transparent 45%),
+                linear-gradient(135deg, #28227a, #1246aa);
+  }
+  .kart {
+    width: min(900px, 92vw); background: #fafafd; border: 3px solid var(--ink);
+    border-radius: 22px; box-shadow: 8px 8px 0 var(--ink); padding: 44px 52px;
+  }
+  .rozet {
+    display: inline-block; background: var(--sun); border: 3px solid var(--ink);
+    border-radius: 999px; padding: 6px 16px; font-weight: 800; font-size: 15px; letter-spacing: .5px;
+  }
+  h1 { font-size: 46px; line-height: 1.1; margin: 22px 0 12px; }
+  p { font-size: 19px; line-height: 1.55; color: #3a3a5c; margin: 0 0 28px; }
+  code { background: #161630; color: #ecefff; padding: 2px 8px; border-radius: 6px; font-size: 17px; }
+  .akis { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
+  .kutu {
+    border: 3px solid var(--ink); border-radius: 14px; padding: 12px 16px; font-weight: 700;
+    box-shadow: 4px 4px 0 var(--ink); background: #fff; text-align: center; font-size: 17px;
+  }
+  .kutu small { display: block; font-weight: 500; color: #6c6c96; font-size: 13px; }
+  .k1 { background: #dbe7ff; } .k2 { background: #fff1c2; } .k3 { background: #d6f8ec; } .k4 { background: #ffe0ef; }
+  .ok { font-size: 26px; font-weight: 800; }
+  .alt { display: flex; justify-content: space-between; font-size: 14px; color: #6c6c96; border-top: 2px dashed #d0d0e4; padding-top: 16px; }
+  #saat { font-weight: 700; color: var(--ink); }
+</style>
+</head>
+<body>
+  <main class="kart">
+    <span class="rozet">NGINX · CONTAINER: web</span>
+    <h1>Bu sayfa bir container'dan geliyor!</h1>
+    <p>Bu HTML dosyasını <code>docker cp</code> ile nginx container'ının içine kopyaladık.
+       Tarayıcı <b>localhost:8080</b> adresine istek attı, Docker bu isteği container'ın
+       <b>80</b> portuna iletti, nginx de bu dosyayı geri gönderdi.</p>
+    <div class="akis">
+      <div class="kutu k1">Tarayıcı<small>senin makinen</small></div><span class="ok">→</span>
+      <div class="kutu k2">:8080<small>-p 8080:80</small></div><span class="ok">→</span>
+      <div class="kutu k3">:80<small>container içi</small></div><span class="ok">→</span>
+      <div class="kutu k4">nginx<small>index.html</small></div>
+    </div>
+    <div class="alt">
+      <span>Sıfırdan Docker · Bölüm 1</span>
+      <span>Sayfa yüklendi: <span id="saat">-</span></span>
+    </div>
+  </main>
+  <script>
+    document.getElementById("saat").textContent = new Date().toLocaleTimeString("tr-TR");
+  </script>
+</body>
+</html>
