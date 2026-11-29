@@ -19,12 +19,12 @@ cd bolum-3-hata-ayiklama
 | Süre | Konu |
 |---|---|
 | 0:00 | Giriş |
-| 0:19 | Vaka 1: container hemen kapanıyor |
-| 1:32 | Çıkış kodları ve docker stop'un 10 saniyesi |
-| 2:49 | Vaka 2: bellekten ölmek (OOM) |
-| 3:20 | Vaka 3: ayakta ama erişilemiyor |
-| 5:04 | İçine bakmak: exec, top, inspect |
-| 6:53 | Restart döngüsü ve özet |
+| 0:17 | Vaka 1: container hemen kapanıyor |
+| 1:28 | Çıkış kodları ve docker stop'un 10 saniyesi |
+| 2:39 | Vaka 2: bellekten ölmek (OOM) |
+| 3:10 | Vaka 3: ayakta ama erişilemiyor |
+| 4:48 | İçine bakmak: exec, top, inspect |
+| 6:29 | Restart döngüsü ve özet |
 
 > **Hata ayıklama sırası:** `docker ps -a` (çıkış kodu) → `docker logs` (sebep) → `docker inspect` (ayarlar) → `docker exec` (içeriden kontrol)
 > Kubernetes'te de aynı: `kubectl get pods` → `logs` → `describe` → `exec`
