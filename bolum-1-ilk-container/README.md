@@ -21,12 +21,12 @@ chmod +x demo.sh temizlik.sh
 | Süre | Konu |
 |---|---|
 | 0:00 | Giriş |
-| 0:25 | Docker hangi problemi çözüyor? |
-| 1:45 | İlk container: hello-world |
-| 3:30 | Web sunucusu ve port mantığı |
-| 7:29 | Container yaşam döngüsü |
-| 9:03 | Image'lar ve katmanlar |
-| 10:18 | Özet ve ödev |
+| 0:23 | Docker hangi problemi çözüyor? |
+| 1:38 | İlk container: hello-world |
+| 3:16 | Web sunucusu ve port mantığı |
+| 6:56 | Container yaşam döngüsü |
+| 8:26 | Image'lar ve katmanlar |
+| 9:40 | Özet ve ödev |
 
 ---
 
