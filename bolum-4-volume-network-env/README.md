@@ -17,12 +17,12 @@ cd bolum-4-volume-network-env
 | Süre | Konu |
 |---|---|
 | 0:00 | Giriş |
-| 0:14 | Container'ı sildim, veri gitti |
-| 1:36 | Named volume: kalıcı veri |
-| 2:44 | Bind mount ve SELinux |
-| 4:34 | Container'lar birbirini nasıl bulur? |
-| 5:49 | Env değişkenleri ve şifreler |
-| 6:38 | Özet ve ödev |
+| 0:12 | Container'ı sildim, veri gitti |
+| 1:30 | Named volume: kalıcı veri |
+| 2:37 | Bind mount ve SELinux |
+| 4:20 | Container'lar birbirini nasıl bulur? |
+| 5:32 | Env değişkenleri ve şifreler |
+| 6:21 | Özet ve ödev |
 
 ---
 
