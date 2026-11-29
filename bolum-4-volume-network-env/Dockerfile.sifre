@@ -1,0 +1,4 @@
+FROM alpine:3.20
+# YANLIŞ: şifre image katmanına gömülür, docker history ile okunur
+ENV DB_PASS=gizli123
+CMD ["sh", "-c", "echo veritabanina baglaniyorum"]
