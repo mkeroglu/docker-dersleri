@@ -21,11 +21,11 @@ cd bolum-6-registry
 |---|---|
 | 0:00 | Giriş |
 | 0:19 | Registry nedir? Image adının anatomisi |
-| 0:51 | Kendi registry'mizi kuruyoruz |
-| 1:35 | Push ve pull |
-| 2:41 | latest tuzağı |
-| 4:06 | Digest ve gerçek hayatta registry |
-| 5:25 | Seri kapanışı |
+| 0:48 | Kendi registry'mizi kuruyoruz |
+| 1:30 | Push ve pull |
+| 2:30 | latest tuzağı |
+| 3:52 | Digest ve gerçek hayatta registry |
+| 5:05 | Seri kapanışı |
 
 ---
 
