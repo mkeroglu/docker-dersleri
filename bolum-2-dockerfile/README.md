@@ -22,12 +22,12 @@ cd bolum-2-dockerfile
 | Süre | Konu |
 |---|---|
 | 0:00 | Giriş |
-| 0:16 | Uygulamamız ve ilk Dockerfile |
-| 2:31 | Neden 1.65 GB? |
-| 3:50 | Doğru Dockerfile, satır satır |
-| 5:46 | Katman cache'i: build neden yavaş? |
-| 7:20 | Root ile çalıştırmak |
-| 8:31 | Özet ve ödev |
+| 0:15 | Uygulamamız ve ilk Dockerfile |
+| 2:33 | Neden 1.65 GB? |
+| 3:54 | Doğru Dockerfile, satır satır |
+| 5:52 | Katman cache'i: build neden yavaş? |
+| 7:26 | Root ile çalıştırmak |
+| 8:39 | Özet ve ödev |
 
 ---
 
