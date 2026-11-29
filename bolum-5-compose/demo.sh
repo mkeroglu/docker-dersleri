@@ -28,7 +28,7 @@ echo; echo "=== Compose ile: tek dosya, tek komut ==="
 adim "8) compose.yaml" 'cat compose.yaml'
 adim "9) Hepsini ayağa kaldır" 'docker compose up -d --build'
 adim "10) Durum (redis dışarıya kapalı)" 'docker compose ps --format "table {{.Service}}\t{{.Status}}\t{{.Ports}}"'
-adim "11) Üç istek (tarayıcıda da açabilirsin: http://localhost:5000)" 'curl -s localhost:5000; curl -s localhost:5000; curl -s localhost:5000'
+adim "11) Üç istek (tarayıcıda da açabilirsin: http://localhost:5000)" 'sleep 2; curl -s localhost:5000; curl -s localhost:5000; curl -s localhost:5000'
 adim "12) Loglar" 'docker compose logs web | tail -3'
 adim "13) Compose'un kurduğu ağ ve volume" 'docker network ls --filter name=bolum-5; docker volume ls --filter name=bolum-5'
 
